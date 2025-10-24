@@ -8,10 +8,10 @@ on:
 
 env:
   REGISTRY: docker.io
-  IMAGE_PREFIX: successtech
+  IMAGE_PREFIX: ${{secrets.DOCKERHUB_USERNAME}}
 
 jobs:
-  build-backend:
+  build-backend: 
     runs-on: ubuntu-latest
     defaults:
       run:
